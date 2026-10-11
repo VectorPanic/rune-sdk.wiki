@@ -1,5 +1,3 @@
-# How a Rune Application Works
-
 A Rune application consists of an application class, one or more scenes, and objects that build each scene. Rune manages the game loop and calls your code when it’s time to create, update, or remove content.
 
 You describe the game’s parts as objects: a scene for the main menu, a scene for the game, and separate classes for, for example, the player and the enemies.
