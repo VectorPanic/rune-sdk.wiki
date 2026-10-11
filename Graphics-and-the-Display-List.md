@@ -1,5 +1,3 @@
-# Graphics and the Display List
-
 Rune organizes graphics through a display list: a hierarchy of visual objects that belong to a scene. You build the scene by adding images, sprites, text and containers, then let Rune update and render them.
 
 This approach will feel familiar if you have worked with Flash or ActionScript 3.
